@@ -40,7 +40,7 @@ super-resolution/
    ```
 4. Create a python virtual environment:
    ```
-   python
+   python -m venv .venv
    ```
 4. Activate the virtual environment (Windows PowerShell):
    ```
